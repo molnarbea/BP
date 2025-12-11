@@ -1,20 +1,116 @@
 *{
     margin: auto;
     color: #456280;
+}
+body{
+    
     background-image: url(kepek/v3.jpg);
     background-repeat: no-repeat;
 }
 main{
-    width: 80%;
-    background-image: url(kepek/v3.jpg);
-    background-repeat: no-repeat;
+    width: 75%;
+    background-color: #cfc6b5;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: auto 1fr 1fr 50px;
-    grid-template-areas: 
-    ;
+    grid-template-rows: 1 fr auto 1fr 50px;
+    grid-template-areas:
+    "h h"
+    "n n"
+    "as ar"
+    "f f"
+    ; 
 }
-nav{}
-aside{}
-article{}
-footer{}
+header{
+    grid-area: h;
+    background-color: #506a85;
+    width: 100%;
+    color: #506a85;
+}
+nav{
+    grid-area: n;
+    margin-top: 40px;
+    width: 100%;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+nav a{
+    padding: 50px;
+    padding-right: 100px;
+    padding-left: 100px;
+    text-decoration: none;
+}
+aside{
+    grid-area: as;
+}
+aside img{
+    height: 300px;
+    width: auto;
+    border: solid 5px #506a85;
+}
+aside table{
+    height:300px;
+}
+article{
+    grid-area: ar;
+    text-align: center;
+}
+article h1{
+    padding: 25px;
+}
+article p{
+    padding: 30px;
+    font-size: 14pt;
+}
+article td, article th{
+    border: 3px, solid, #506a85;
+    padding: 5px;
+}
+article table{
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+article th{
+    background-color: #506a85;
+    color: #f3efe9;;
+}
+article tr:nth-child(even){
+    background-color: #dad5ca;
+}
+article tr:nth-child(odd){
+    background-color: #f3efe9;
+}
+footer{
+    grid-area: f;
+    width: 100%;
+    margin-bottom: 20px;
+}
+footer p{
+    background-color: #506a85;
+    color: #f3efe9;
+    text-align: center;
+    padding: 15px;
+}
+@media (max-width: 1000px) {
+    main{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+        grid-template-areas:
+        "h"
+        "n"
+        "ar"
+        "as"
+        "f "
+        ; 
+    }
+    nav{
+        margin-top: 20px;
+        padding-bottom: 10px;
+        padding-top: 10px;
+    }
+    nav a{
+        padding: 25px;
+        padding-right: 25px;
+        padding-left: 25px;
+    }
+}
