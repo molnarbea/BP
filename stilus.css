@@ -1,0 +1,20 @@
+*{
+    margin: auto;
+    color: #456280;
+    background-image: url(kepek/v3.jpg);
+    background-repeat: no-repeat;
+}
+main{
+    width: 80%;
+    background-image: url(kepek/v3.jpg);
+    background-repeat: no-repeat;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr 1fr 50px;
+    grid-template-areas: 
+    ;
+}
+nav{}
+aside{}
+article{}
+footer{}
